@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=DM+Sans:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+:root {
+  /* Base */
+  --bg-primary:    #0f1117;
+  --bg-surface:    #1a1d27;
+  --bg-elevated:   #22263a;
+  --border:        #2e3347;
+
+  /* Texto */
+  --text-primary:  #e8eaf0;
+  --text-secondary:#8b90a0;
+  --text-muted:    #555b70;
+
+  /* Acento */
+  --accent:        #4f7ef7;
+  --accent-hover:  #3d6ce4;
+
+  /* Status */
+  --status-open:       #f59e0b;
+  --status-in-progress:#4f7ef7;
+  --status-closed:     #22c55e;
+
+  /* Prioridade */
+  --priority-low:    #6b7280;
+  --priority-medium: #f59e0b;
+  --priority-high:   #ef4444;
+}
+
+@theme inline {
+  --color-background: var(--bg-primary);
+  --color-foreground: var(--text-primary);
+  --font-sans: 'DM Sans', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+::placeholder {
+  color: var(--text-muted) !important;
+}
+
+input, textarea, select {
+  color-scheme: dark;
+}
+
+@keyframes tf-shimmer {
+  0%   { opacity: 0.35; }
+  50%  { opacity: 0.7;  }
+  100% { opacity: 0.35; }
+}
+
+.animate-shimmer {
+  animation: tf-shimmer 1.5s ease-in-out infinite;
+}

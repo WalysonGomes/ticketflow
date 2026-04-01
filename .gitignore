@@ -1,0 +1,19 @@
+# Orchestration state
+.sisyphus/
+
+# Linter cache
+.ruff_cache/
+
+# Development artifacts
+patch.diff
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
