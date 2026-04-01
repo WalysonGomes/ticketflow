@@ -31,7 +31,7 @@ O TicketFlow é uma solução simplificada para centralizar a abertura e o acomp
 ![TicketFlow Desktop](docs/screenshots/t9-manual-desktop.png)
 
 ### Mobile
-![TicketFlow Mobile](docs/screenshots/t9-manual-mobile.png)
+<img src="docs/screenshots/t9-manual-mobile.png" alt="TicketFlow Mobile" width="360" />
 
 ---
 
